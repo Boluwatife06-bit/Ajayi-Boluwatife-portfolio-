@@ -1,8 +1,8 @@
 // Update the contact details below before publishing.
 const CONTACT = {
-  email: "your.email@example.com",
-  linkedin: "https://www.linkedin.com/in/your-profile",
-  github: "https://github.com/your-username"
+  email: "boluwatife06-bit@proton.me",
+  linkedin: "https://ng.linkedin.com/in/boluwatife-ajayi-aa4874403",
+  github: "https://github.com/Boluwatife06-bit/"
 };
 
 document.getElementById("year").textContent = new Date().getFullYear();
